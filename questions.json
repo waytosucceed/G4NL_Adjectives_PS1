@@ -1,0 +1,262 @@
+{
+  "heading": "Adjectives",
+  "topics": [
+    {
+      "heading": "Adjectives",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Identify the adjective in this sentence:<br> The fluffy clouds drifted across the sky.",
+    "options": [
+      { "text": "sky" },
+      { "text": "drifted" },
+      { "text": "fluffy" },
+      { "text": "clouds" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word is an adjective?",
+    "options": [
+      { "text": "singing" },
+      { "text": "large" },
+      { "text": "plane" },
+      { "text": "ran" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the adjective in this sentence:<br> The shiny coin fell on the floor.",
+    "options": [
+      { "text": "fell" },
+      { "text": "coin" },
+      { "text": "floor" },
+      { "text": "shiny" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "Which sentence contains an adjective?",
+    "options": [
+      { "text": "The bird flew away." },
+      { "text": "She saw a green frog." },
+      { "text": "They walked home." },
+      { "text": "He ate his lunch." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Choose the adjective that best describes the cake:<br> The cake was ______.",
+    "options": [
+      { "text": "eat" },
+      { "text": "sweet" },
+      { "text": "slowly" },
+      { "text": "ate" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the adjective in this sentence:<br> The noisy children played in the park.",
+    "options": [
+      { "text": "park" },
+      { "text": "played" },
+      { "text": "noisy" },
+      { "text": "children" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Identify the adjective in this sentence:<br> The gentle breeze rustled the leaves.",
+    "options": [
+      { "text": "breeze" },
+      { "text": "rustled" },
+      { "text": "leaves" },
+      { "text": "gentle" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "Which adjective best completes this sentence?<br> The ______ dog wagged its tail.",
+    "options": [
+      { "text": "run" },
+      { "text": "bark" },
+      { "text": "happy" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the adjectives in this sentence:<br> The old, wooden chair creaked.",
+    "options": [
+      { "text": "chair, creaked" },
+      { "text": "old, wooden" },
+      { "text": "old, creaked" },
+      { "text": "wooden, creaked" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the adjective in this sentence:<br> The crispy chips taste good.",
+    "options": [
+      { "text": "chips" },
+      { "text": "taste" },
+      { "text": "crispy" },
+      { "text": "were" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Which adjective best completes this sentence?<br> The ______ path led to the old house.",
+    "options": [
+      { "text": "walking" },
+      { "text": "winding" },
+      { "text": "fast" },
+      { "text": "jump" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the adjective in this sentence:<br> The bitter lemon made a sour face.",
+    "options": [
+      { "text": "lemon" },
+      { "text": "made" },
+      { "text": "bitter" },
+      { "text": "face" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Choose the adjective that best completes the sentence:<br> The __________ aroma of the baking bread filled the kitchen.",
+    "options": [
+      { "text": "bake" },
+      { "text": "filling" },
+      { "text": "adventurous" },
+      { "text": "enticing" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the adjective in this sentence:<br> The deceptive calm of the still pond hid the crocodile's lurking presence.",
+    "options": [
+      { "text": "pond" },
+      { "text": "hid" },
+      { "text": "deceptive" },
+      { "text": "presence" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the adjective in this sentence:<br> The resilient plant survived the harsh winter.",
+    "options": [
+      { "text": "plant" },
+      { "text": "resilient" },
+      { "text": "survived" },
+      { "text": "winter" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the adjective in this sentence:<br> The fragrant, blossoming flowers attracted many butterflies.",
+    "options": [
+      { "text": "flowers" },
+      { "text": "attracted" },
+      { "text": "butterflies" },
+      { "text": "fragrant" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the adjective in this sentence:<br> The persistent rain created large puddles on the uneven path.",
+    "options": [
+      { "text": "rain" },
+      { "text": "created" },
+      { "text": "persistent" },
+      { "text": "puddles" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the adjective in this sentence:<br> The adaptable chameleon changed its colour to match the surrounding leaves.",
+    "options": [
+      { "text": "chameleon" },
+      { "text": "changed" },
+      { "text": "adaptable" },
+      { "text": "leaves" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Which sentence contains an adjective that tells what kind?",
+    "options": [
+      { "text": "The five birds chirped." },
+      { "text": "The old house stood." },
+      { "text": "They bought many toys." },
+      { "text": "He read some stories." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the adjective in this sentence:<br> The rusty gate creaked loudly in the night.",
+    "options": [
+      { "text": "gate" },
+      { "text": "creaked" },
+      { "text": "rusty" },
+      { "text": "night" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word 'gallows' mean?",
+    "options": [
+      { "text": "A place for storing food" },
+      { "text": "A wooden structure used for hanging criminals" },
+      { "text": "A room for reading books" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does 'mercy' mean?",
+    "options": [
+      { "text": "Being angry at someone" },
+      { "text": "Showing compassion or forgiveness" },
+      { "text": "Running away from danger" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Choose the sentence that correctly uses 'intrigued'.",
+    "options": [
+      { "text": "She was intrigued by the strange footprints in the garden." },
+      { "text": "She was intrigued the heavy box." },
+      { "text": "She intrigued the door shut." }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
